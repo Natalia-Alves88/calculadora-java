@@ -25,6 +25,11 @@ Este é um projeto simples de **calculadora em Java**, desenvolvido para pratica
 * Tratamento de exceções; (try-catch);
 * Boas práticas de organização de código.
 
+## 🚀 Melhorias comparado ao projeto inspirador:
+
+* Retirado nextline, pois iria pular as linhas e não há necessidade;
+* Inserido metódo de repetição while para que o comando não seja sempre encerrado após um cálculo.
+
 
 💻 Esse projeto foi feito baseado no tutorial do canal do [Olavo Neves](https://www.youtube.com/watch?v=T3-ZrOO20Cs).
 
